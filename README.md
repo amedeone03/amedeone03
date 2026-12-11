@@ -1,14 +1,21 @@
-# Hi there, I am Amedeo.
+# Hi there, I'm Amedeo.
 
-I am graduating in Computer Engineering from the University of Trieste and preparing to start an MSc in Mathematical Modelling and Computation at DTU.
+I'm an MSc student in **Mathematical Modelling and Computation at DTU**, with a background in Computer Engineering from the University of Trieste.
 
-My bachelor's thesis is based on:
-**A multi-objective optimization framework based on information sharing for serially connected robot design**
+Currently joining **Audo Copenhagen** as an ESG Data Analyst, with experience in machine learning, computer vision, and backend development.
 
-I am interested in computer vision, machine learning, sports analytics, and data-driven approaches to movement, training, and mixed martial arts.
+I like building things, solving problems, and figuring out how stuff works.
 
-## Experience
+## Tech Stack
 
-I previously worked as a Software Engineer Intern at DAVE Embedded Systems, where I benchmarked embedded Linux platforms for machine learning inference.
+**Languages:** Python · SQL · Java · MATLAB · Bash
 
-**Tools:** Python · MATLAB · Java · PyTorch · TensorFlow · NumPy · pandas · OpenCV · Git · Linux
+**ML & Computer Vision:** PyTorch · TensorFlow · scikit-learn · OpenCV · YOLO · ONNX Runtime · MLflow
+
+**Backend & Data:** FastAPI · PostgreSQL · SQLAlchemy · NumPy · pandas
+
+**Cloud & DevOps:** AWS · Docker · GitHub Actions · Linux · Git · pytest
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/amedeo-bozzoli-341939283/) · [Email](mailto:amedeobozzoli2003@gmail.com)
